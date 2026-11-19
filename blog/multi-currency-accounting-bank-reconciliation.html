@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="bn" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>আন্তর্জাতিক বাণিজ্যে মাল্টি-কারেন্সি বুককিপিং ও ব্যাংক রিকনসিলিয়েশন — Rifat Uddin Blog</title>
+  <meta name="title" content="আন্তর্জাতিক বাণিজ্যে মাল্টি-কারেন্সি বুককিপিং ও ব্যাংক রিকনসিলিয়েশন: প্র্যাকটিক্যাল গাইড">
+  <meta name="description" content="সংযুক্ত আরব আমিরাত (UAE) ও বাংলাদেশের বাণিজ্যে একাধিক মুদ্রায় লেনদেন, কারেন্সি ফ্ল্যাকচুয়েশন এবং ব্যাংক রিকনসিলিয়েশনের বাস্তব অভিজ্ঞতা। লিখেছেন রিফাত উদ্দিন।">
+  <meta name="keywords" content="মাল্টি-কারেন্সি বুককিপিং, ব্যাংক রিকনসিলিয়েশন, কারেন্সি ফ্ল্যাকচুয়েশন, কর্পোরেট ফাইন্যান্স, রিফাত উদ্দিন, Rifat Uddin, International Accounting">
+  <meta name="author" content="Rifat Uddin">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://rifatuddin.ami.bd/blog/multi-currency-accounting-bank-reconciliation.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Rifat Uddin Blog">
+  <meta property="og:title" content="আন্তর্জাতিক বাণিজ্যে মাল্টি-কারেন্সি বুককিপিং ও ব্যাংক রিকনসিলিয়েশন: প্র্যাকটিক্যাল গাইড">
+  <meta property="og:description" content="AED, USD ও BDT কারেন্সিতে লেনদেনের জেনারেল লেজার গভর্নেন্স ও ট্রায়াল ব্যালেন্স মেলানোর বাস্তব নির্দেশিকা।">
+  <meta property="og:url" content="https://rifatuddin.ami.bd/blog/multi-currency-accounting-bank-reconciliation.html">
+  <meta property="og:image" content="https://rifatuddin.ami.bd/rifat-executive-dubai.jpg">
+  <meta property="article:published_time" content="2026-11-19T23:20:00+06:00">
+  <meta property="article:author" content="https://rifatuddin.ami.bd/">
+  <meta property="article:section" content="Corporate Finance & International Trade">
+
+  <link rel="icon" type="image/x-icon" href="../favicon.ico?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://rifatuddin.ami.bd/blog/multi-currency-accounting-bank-reconciliation.html"
+    },
+    "headline": "আন্তর্জাতিক বাণিজ্যে মাল্টি-কারেন্সি বুককিপিং ও ব্যাংক রিকনসিলিয়েশন: প্র্যাকটিক্যাল গাইড",
+    "description": "সংযুক্ত আরব আমিরাত (UAE) ও বাংলাদেশের বাণিজ্যে একাধিক মুদ্রায় লেনদেন, কারেন্সি ফ্ল্যাকচুয়েশন এবং ব্যাংক রিকনসিলিয়েশনের বাস্তব অভিজ্ঞতা।",
+    "image": "https://rifatuddin.ami.bd/rifat-executive-dubai.jpg",
+    "author": {
+      "@type": "Person",
+      "name": "Rifat Uddin",
+      "url": "https://rifatuddin.ami.bd/",
+      "jobTitle": "Accounts & HR Manager at Family Tex Fabrics Fzco (UAE/BD)"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Sohoz Karbar Tech Solutions",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://rifatuddin.ami.bd/sk-tech-solutions-logo.png"
+      }
+    },
+    "datePublished": "2026-11-19T23:20:00+06:00",
+    "dateModified": "2026-11-19T23:20:00+06:00"
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-deep: #060913;
+      --bg-card: rgba(13, 20, 36, 0.75);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-glow: rgba(56, 189, 248, 0.25);
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --cyan: #38bdf8;
+      --gold: #facc15;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.85;
+      padding: 0 16px;
+      font-size: 1.05rem;
+    }
+    .header-nav {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.15rem;
+    }
+    .brand-logo span { color: var(--cyan); }
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--cyan); }
+    .article-container { max-width: 860px; margin: 40px auto 80px; }
+    .breadcrumb { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 20px; }
+    .breadcrumb a { color: var(--cyan); text-decoration: none; }
+    .article-header { margin-bottom: 32px; }
+    .article-category {
+      display: inline-block;
+      padding: 4px 14px;
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--cyan);
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+    h1 { font-size: 2.3rem; color: #fff; line-height: 1.35; margin-bottom: 16px; font-weight: 700; }
+    .meta-bar {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .meta-author-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 2px solid var(--cyan);
+      object-fit: cover;
+    }
+    .featured-media {
+      margin: 28px 0 36px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border-glow);
+      background: #090e1c;
+    }
+    .featured-media img { width: 100%; height: auto; max-height: 440px; object-fit: cover; display: block; }
+    .adsense-slot-container {
+      margin: 32px 0;
+      padding: 16px;
+      background: rgba(13, 20, 36, 0.4);
+      border: 1px dashed rgba(56, 189, 248, 0.25);
+      border-radius: 12px;
+      text-align: center;
+      min-height: 100px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .adsense-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; color: #64748b; margin-bottom: 6px; }
+    .article-body h2 { font-size: 1.6rem; color: var(--cyan); margin: 36px 0 16px; font-weight: 700; line-height: 1.4; }
+    .article-body p { margin-bottom: 20px; color: #cbd5e1; text-align: justify; }
+    .callout-box {
+      background: rgba(56, 189, 248, 0.08);
+      border-left: 4px solid var(--cyan);
+      padding: 20px 24px;
+      border-radius: 0 12px 12px 0;
+      margin: 28px 0;
+      color: #e2e8f0;
+    }
+    .author-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glow);
+      border-radius: 16px;
+      padding: 28px;
+      margin: 48px 0;
+      display: flex;
+      gap: 24px;
+      align-items: center;
+    }
+    .author-card img { width: 90px; height: 90px; border-radius: 50%; border: 2px solid var(--cyan); object-fit: cover; }
+    .author-info h4 { font-size: 1.25rem; color: #fff; margin-bottom: 6px; }
+    .author-info p { color: var(--text-muted); font-size: 0.95rem; line-height: 1.5; margin-bottom: 8px; }
+    footer {
+      max-width: 960px;
+      margin: 0 auto 40px;
+      text-align: center;
+      color: #64748b;
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 24px;
+    }
+    footer a { color: var(--text-muted); text-decoration: none; margin: 0 10px; }
+    footer a:hover { color: var(--cyan); }
+  </style>
+</head>
+<body>
+
+  <header class="header-nav">
+    <a href="/" class="brand-logo">
+      <img src="../favicon-32x32.png" alt="Rifat Uddin" width="28" height="28" style="border-radius: 6px;">
+      Rifat Uddin <span>Blog</span>
+    </a>
+    <nav class="nav-links">
+      <a href="/">Home</a>
+      <a href="/blog/">All Articles</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="article-container">
+    <div class="breadcrumb">
+      <a href="/">Home</a> &rsaquo; <a href="/blog/">Blog</a> &rsaquo; <span>মাল্টি-কারেন্সি অ্যাকাউন্টস ও ব্যাংক সমন্বয়</span>
+    </div>
+
+    <article>
+      <header class="article-header">
+        <span class="article-category">Corporate Finance & International Trade</span>
+        <h1>আন্তর্জাতিক বাণিজ্যে মাল্টি-কারেন্সি বুককিপিং ও ব্যাংক রিকনসিলিয়েশন: প্র্যাকটিক্যাল গাইড</h1>
+        <div class="meta-bar">
+          <img src="../rifat-executive-dubai.jpg" alt="Rifat Uddin" class="meta-author-avatar">
+          <div>
+            <strong>রিফাত উদ্দিন (Rifat Uddin)</strong>
+            <div style="font-size: 0.85rem; color: #64748b;">প্রকাশিত: নভেম্বর ২০২৬ &bull; ৮ মিনিট পাঠ &bull; করপোরেট ফিন্যান্স</div>
+          </div>
+        </div>
+      </header>
+
+      <div class="featured-media">
+        <img src="../rifat-executive-dubai.jpg" alt="Executive Multi-currency Accounting">
+      </div>
+
+      <!-- Top AdSense Slot -->
+      <div class="adsense-slot-container">
+        <span class="adsense-label">Advertisement</span>
+        <div style="color: #475569; font-size: 0.9rem;">[Google AdSense Responsive Header Banner]</div>
+      </div>
+
+      <div class="article-body">
+        <p>সংযুক্ত আরব আমিরাত (UAE) এবং বাংলাদেশের টেক্সটাইল ট্রেডিং করিডোরে ব্যবসা পরিচালনার সময় সবচেয়ে বড় চ্যালেঞ্জগুলোর একটি হলো—<strong>একাধিক মুদ্রায় (AED, USD, BDT) লেনদেনের সঠিক হিসাব রাখা এবং মুদ্রার মান ওঠানামার (Forex Fluctuation) কারণে হওয়া লাভ বা ক্ষতি সমন্বয় করা</strong>।</p>
+
+        <p>একটি আন্তর্জাতিক এলসি (Letter of Credit) খোলার দিন ডলারের যে রেট থাকে, মালামাল ডেলিভারি হয়ে পেমেন্ট রিলিজ হতে হতে সেই রেট পরিবর্তন হয়ে যেতে পারে। সঠিক ডাবল-এন্ট্রি বুককিপিং না থাকলে কোম্পানির খাতায় লাখ টাকার পার্থক্য তৈরি হতে পারে।</p>
+
+        <h2>১. রিয়েলাইজড বনাম আনরিয়েলাইজড ফরেন এক্সচেঞ্জ গেইন/লস</h2>
+        <ul>
+          <li><strong>Unrealized Gain/Loss:</strong> মাস শেষে আপনার বিদেশী ব্যাংক অ্যাকাউন্টে থাকা ব্যালেন্স যখন লোকাল মুদ্রায় কনভার্ট করে বুক ভ্যালু হিসাব করা হয়, কিন্তু টাকা এখনো উইথড্র করা হয়নি।</li>
+          <li><strong>Realized Gain/Loss:</strong> যখন ব্যাংক থেকে প্রকৃত কনভার্শন সম্পন্ন হয় এবং টাকা লোকাল ব্যাংক অ্যাকাউন্টে ক্যাশ হিসেবে জমা পড়ে।</li>
+        </ul>
+
+        <!-- Mid AdSense Slot -->
+        <div class="adsense-slot-container">
+          <span class="adsense-label">Advertisement</span>
+          <div style="color: #475569; font-size: 0.9rem;">[Google AdSense In-Article Native Unit]</div>
+        </div>
+
+        <h2>২. ব্যাংক রিকনসিলিয়েশনের ৩টি বাধ্যতামূলক নিয়ম</h2>
+        <p>ব্যাংক স্টেটমেন্ট ও কোম্পানির লেজার হুবহু মেলাতে নিচের ৩টি বিষয় সবসময় খেয়াল রাখতে হয়:</p>
+        <ol>
+          <li><strong>ট্রানজিট বা ডিপোজিট ইন ট্রানজিট:</strong> আপনি টাকা জমা দিয়েছেন কিন্তু ব্যাংক ক্লিয়ারিং হতে ২ দিন সময় নিয়েছে।</li>
+          <li><strong>অনার্ড চেক (Outstanding Cheques):</strong> পার্টিকে চেক কেটে দেওয়া হয়েছে কিন্তু পার্টি এখনো ব্যাংকে জমা দিয়ে টাকা তোলেনি।</li>
+          <li><strong>ব্যাংক চার্জ ও সুইফট ফি:</strong> আন্তর্জাতিক ওয়্যার ট্রান্সফারের সময় ইন্টারমিডিয়ারি ব্যাংক যে ২০-৩০ ডলার চার্জ কাটে, তা সরাসরি এক্সপেন্স লেজারে পোস্ট করা।</li>
+        </ol>
+      </div>
+
+      <!-- Author Bio -->
+      <div class="author-card">
+        <img src="../rifat-executive-dubai.jpg" alt="Rifat Uddin">
+        <div class="author-info">
+          <h4>রিফাত উদ্দিন (Rifat Uddin)</h4>
+          <p>Accounts & HR Manager at Family Tex Fabrics Fzco (UAE/BD) & Founder of Sohoz Karbar Tech Solutions। মাল্টি-কারেন্সি অ্যাকাউন্টস গভর্নেন্স ও ট্রায়াল ব্যালেন্স অডিট স্পেশালিস্ট।</p>
+        </div>
+      </div>
+
+      <!-- Bottom AdSense Slot -->
+      <div class="adsense-slot-container">
+        <span class="adsense-label">Advertisement</span>
+        <div style="color: #475569; font-size: 0.9rem;">[Google AdSense Matched Content / Bottom Responsive]</div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Rifat Uddin. All rights reserved. | <a href="/privacy-policy.html">Privacy Policy</a> | <a href="/terms.html">Terms of Service</a> | <a href="/disclaimer.html">Disclaimer</a></p>
+  </footer>
+
+</body>
+</html>

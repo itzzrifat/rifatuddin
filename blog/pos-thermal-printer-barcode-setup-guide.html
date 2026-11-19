@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="bn" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>দোকানে দ্রুততম থার্মাল প্রিন্টিং ও বারকোড বিলিং সেটআপ গাইড — Rifat Uddin Blog</title>
+  <meta name="title" content="দোকানে দ্রুততম থার্মাল প্রিন্টিং ও বারকোড বিলিং সেটআপ গাইড">
+  <meta name="description" content="দোকানে দ্রুততম সময়ে রসিদ প্রিন্ট, ESC/POS থার্মাল প্রিন্টার ড্রাইভার এবং বারকোড স্ক্যানার কনফিগারেশনের সহজ টেকনিক্যাল গাইড। লিখেছেন রিফাত উদ্দিন।">
+  <meta name="keywords" content="থার্মাল প্রিন্টার সেটআপ, ESC/POS Printer, বারকোড স্ক্যানার, SohozKarbar ERP, পিওএস বিলিং, রিফাত উদ্দিন, Rifat Uddin, POS Hardware">
+  <meta name="author" content="Rifat Uddin">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://rifatuddin.ami.bd/blog/pos-thermal-printer-barcode-setup-guide.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Rifat Uddin Blog">
+  <meta property="og:title" content="দোকানে দ্রুততম থার্মাল প্রিন্টিং ও বারকোড বিলিং সেটআপ গাইড">
+  <meta property="og:description" content="কাস্টমার লাইনে দাঁড়িয়ে? ১ সেকেন্ডে থার্মাল রসিদ বের করার কমপ্লিট হার্ডওয়্যার ও ড্রাইভার সেটআপ।">
+  <meta property="og:url" content="https://rifatuddin.ami.bd/blog/pos-thermal-printer-barcode-setup-guide.html">
+  <meta property="og:image" content="https://rifatuddin.ami.bd/demo-pos-app.jpg">
+  <meta property="article:published_time" content="2026-11-19T23:15:00+06:00">
+  <meta property="article:author" content="https://rifatuddin.ami.bd/">
+  <meta property="article:section" content="Hardware & POS Engineering">
+
+  <link rel="icon" type="image/x-icon" href="../favicon.ico?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://rifatuddin.ami.bd/blog/pos-thermal-printer-barcode-setup-guide.html"
+    },
+    "headline": "দোকানে দ্রুততম থার্মাল প্রিন্টিং ও বারকোড বিলিং সেটআপ গাইড",
+    "description": "দোকানে দ্রুততম সময়ে রসিদ প্রিন্ট, ESC/POS থার্মাল প্রিন্টার ড্রাইভার এবং বারকোড স্ক্যানার কনফিগারেশনের সহজ টেকনিক্যাল গাইড।",
+    "image": "https://rifatuddin.ami.bd/demo-pos-app.jpg",
+    "author": {
+      "@type": "Person",
+      "name": "Rifat Uddin",
+      "url": "https://rifatuddin.ami.bd/",
+      "jobTitle": "Founder & Creator, SohozKarbar ERP"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Sohoz Karbar Tech Solutions",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://rifatuddin.ami.bd/sk-tech-solutions-logo.png"
+      }
+    },
+    "datePublished": "2026-11-19T23:15:00+06:00",
+    "dateModified": "2026-11-19T23:15:00+06:00"
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-deep: #060913;
+      --bg-card: rgba(13, 20, 36, 0.75);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-glow: rgba(56, 189, 248, 0.25);
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --cyan: #38bdf8;
+      --gold: #facc15;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.85;
+      padding: 0 16px;
+      font-size: 1.05rem;
+    }
+    .header-nav {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.15rem;
+    }
+    .brand-logo span { color: var(--cyan); }
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--cyan); }
+    .article-container { max-width: 860px; margin: 40px auto 80px; }
+    .breadcrumb { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 20px; }
+    .breadcrumb a { color: var(--cyan); text-decoration: none; }
+    .article-header { margin-bottom: 32px; }
+    .article-category {
+      display: inline-block;
+      padding: 4px 14px;
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--cyan);
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+    h1 { font-size: 2.3rem; color: #fff; line-height: 1.35; margin-bottom: 16px; font-weight: 700; }
+    .meta-bar {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .meta-author-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 2px solid var(--cyan);
+      object-fit: cover;
+    }
+    .featured-media {
+      margin: 28px 0 36px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border-glow);
+      background: #090e1c;
+    }
+    .featured-media img { width: 100%; height: auto; max-height: 440px; object-fit: cover; display: block; }
+    .adsense-slot-container {
+      margin: 32px 0;
+      padding: 16px;
+      background: rgba(13, 20, 36, 0.4);
+      border: 1px dashed rgba(56, 189, 248, 0.25);
+      border-radius: 12px;
+      text-align: center;
+      min-height: 100px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .adsense-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; color: #64748b; margin-bottom: 6px; }
+    .article-body h2 { font-size: 1.6rem; color: var(--cyan); margin: 36px 0 16px; font-weight: 700; line-height: 1.4; }
+    .article-body p { margin-bottom: 20px; color: #cbd5e1; text-align: justify; }
+    .callout-box {
+      background: rgba(56, 189, 248, 0.08);
+      border-left: 4px solid var(--cyan);
+      padding: 20px 24px;
+      border-radius: 0 12px 12px 0;
+      margin: 28px 0;
+      color: #e2e8f0;
+    }
+    .author-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glow);
+      border-radius: 16px;
+      padding: 28px;
+      margin: 48px 0;
+      display: flex;
+      gap: 24px;
+      align-items: center;
+    }
+    .author-card img { width: 90px; height: 90px; border-radius: 50%; border: 2px solid var(--cyan); object-fit: cover; }
+    .author-info h4 { font-size: 1.25rem; color: #fff; margin-bottom: 6px; }
+    .author-info p { color: var(--text-muted); font-size: 0.95rem; line-height: 1.5; margin-bottom: 8px; }
+    footer {
+      max-width: 960px;
+      margin: 0 auto 40px;
+      text-align: center;
+      color: #64748b;
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 24px;
+    }
+    footer a { color: var(--text-muted); text-decoration: none; margin: 0 10px; }
+    footer a:hover { color: var(--cyan); }
+  </style>
+</head>
+<body>
+
+  <header class="header-nav">
+    <a href="/" class="brand-logo">
+      <img src="../favicon-32x32.png" alt="Rifat Uddin" width="28" height="28" style="border-radius: 6px;">
+      Rifat Uddin <span>Blog</span>
+    </a>
+    <nav class="nav-links">
+      <a href="/">Home</a>
+      <a href="/blog/">All Articles</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="article-container">
+    <div class="breadcrumb">
+      <a href="/">Home</a> &rsaquo; <a href="/blog/">Blog</a> &rsaquo; <span>থার্মাল প্রিন্টার ও বারকোড বিলিং</span>
+    </div>
+
+    <article>
+      <header class="article-header">
+        <span class="article-category">Hardware & POS Engineering</span>
+        <h1>দোকানে দ্রুততম থার্মাল প্রিন্টিং ও বারকোড বিলিং সেটআপ গাইড</h1>
+        <div class="meta-bar">
+          <img src="../rifat-executive-dubai.jpg" alt="Rifat Uddin" class="meta-author-avatar">
+          <div>
+            <strong>রিফাত উদ্দিন (Rifat Uddin)</strong>
+            <div style="font-size: 0.85rem; color: #64748b;">প্রকাশিত: নভেম্বর ২০২৬ &bull; ৬ মিনিট পাঠ &bull; হার্ডওয়্যার গাইড</div>
+          </div>
+        </div>
+      </header>
+
+      <div class="featured-media">
+        <img src="../demo-pos-app.jpg" alt="Thermal Receipt POS Printer Setup">
+      </div>
+
+      <!-- Top AdSense Slot -->
+      <div class="adsense-slot-container">
+        <span class="adsense-label">Advertisement</span>
+        <div style="color: #475569; font-size: 0.9rem;">[Google AdSense Responsive Header Banner]</div>
+      </div>
+
+      <div class="article-body">
+        <p>ব্যস্ত রিটেইল শপ, সুপারশপ বা ফার্মেসিতে বিক্রির সময় কাস্টমারকে বেশিক্ষণ দাঁড়িয়ে রাখা মানেই কাস্টমার অভিজ্ঞতা নষ্ট হওয়া। সাধারণ ইঙ্কজেট বা লেজার প্রিন্টারে এক পাতা প্রিন্ট হতে যেখানে ১০ থেকে ১৫ সেকেন্ড সময় লাগে, সেখানে একটি আধুনিক <strong>ESC/POS থার্মাল প্রিন্টার</strong> মাত্র ০.৫ সেকেন্ডে ক্রিস্প রসিদ কেটে দেয়, কোনো কালি বা টোনারের খরচ ছাড়াই!</p>
+
+        <h2>১. ৫৮ মিমি বনাম ৮০ মিমি থার্মাল প্রিন্টার</h2>
+        <p>দোকানের জন্য প্রিন্টার কেনার আগে সাইজ বোঝা জরুরি:</p>
+        <ul>
+          <li><strong>৫৮ মিমি (2-inch Printer):</strong> ছোট মুদি দোকান, চায়ের ক্যাফে, মোবাইল রিচার্জ বা ফ্লেক্সিলোডের রসিদের জন্য পারফেক্ট। দামেও সাশ্রয়ী এবং কম জায়গা নেয়।</li>
+          <li><strong>৮০ মিমি (3-inch Printer):</strong> সুপারশপ, রেস্তোরাঁ, ফার্মেসি ও ডিপার্টমেন্টাল স্টোরের জন্য স্ট্যান্ডার্ড। এতে বাংলা ফন্ট, কোম্পানির লোগো, বিস্তারিত পণ্যের নাম ও কিউআর কোড খুব স্পষ্টভাবে ছাপা যায়।</li>
+        </ul>
+
+        <!-- Mid AdSense Slot -->
+        <div class="adsense-slot-container">
+          <span class="adsense-label">Advertisement</span>
+          <div style="color: #475569; font-size: 0.9rem;">[Google AdSense In-Article Native Unit]</div>
+        </div>
+
+        <h2>২. ব্রাউজার ডায়ালগ ছাড়া "ইনস্ট্যান্ট সাইলেন্ট প্রিন্ট"</h2>
+        <p>সাধারণ ওয়েব সফটওয়্যারে 'Print' চাপলে উইন্ডোজের প্রিন্টার ডায়ালগ বক্স এসে আটকে থাকে, যা কাউন্টারে বিলিংয়ে চরম বিলম্ব ঘটায়।</p>
+
+        <div class="callout-box">
+          <strong>টেকনিক্যাল টিপস:</strong> Google Chrome বা Chromium ব্রাউজারের শর্টকাট প্রোপার্টিজে গিয়ে টার্গেটের শেষে <code>--kiosk-printing</code> ফ্ল্যাগ যুক্ত করে দিন। এতে কোনো প্রিভিউ বক্স ছাড়া ক্লিক করার সাথে সাথেই স্বয়ংক্রিয়ভাবে থার্মাল রসিদ বের হয়ে আসবে।
+        </div>
+      </div>
+
+      <!-- Author Bio -->
+      <div class="author-card">
+        <img src="../rifat-executive-dubai.jpg" alt="Rifat Uddin">
+        <div class="author-info">
+          <h4>রিফাত উদ্দিন (Rifat Uddin)</h4>
+          <p>Founder, <strong>Sohoz Karbar Tech Solutions</strong> & Creator of SohozKarbar ERP। পিওএস ডিভাইস ইন্টিগ্রেশন ও হাই-স্পিড বিলিং সিস্টেম ডিজাইনার।</p>
+        </div>
+      </div>
+
+      <!-- Bottom AdSense Slot -->
+      <div class="adsense-slot-container">
+        <span class="adsense-label">Advertisement</span>
+        <div style="color: #475569; font-size: 0.9rem;">[Google AdSense Matched Content / Bottom Responsive]</div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Rifat Uddin. All rights reserved. | <a href="/privacy-policy.html">Privacy Policy</a> | <a href="/terms.html">Terms of Service</a> | <a href="/disclaimer.html">Disclaimer</a></p>
+  </footer>
+
+</body>
+</html>
