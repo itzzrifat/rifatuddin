@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="bn" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Insights & Knowledge Hub — Rifat Uddin Official Blog</title>
+  <meta name="title" content="Insights & Knowledge Hub — Rifat Uddin Official Blog">
+  <meta name="description" content="এসএমই ব্যবসা, ক্লাউড ইআরপি, একাউন্টিং, অডিট ও ট্যাক্সেশনের প্র্যাকটিক্যাল গাইড ও আর্টিকেল। লিখেছেন রিফাত উদ্দিন, Founder Sohoz Karbar Tech Solutions।">
+  <meta name="keywords" content="Rifat Uddin Blog, রিফাত উদ্দিন ব্লগ, SohozKarbar ERP, এসএমই একাউন্টিং, ব্যবসার হিসাব নিকাশ, ক্লাউড পিওএস, ট্যাক্স ভ্যাট গাইড বাংলাদেশ">
+  <meta name="author" content="Rifat Uddin">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://rifatuddin.ami.bd/blog/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Rifat Uddin Official Blog">
+  <meta property="og:title" content="Insights & Knowledge Hub — Rifat Uddin Official Blog">
+  <meta property="og:description" content="ক্ষুদ্র ব্যবসা ব্যবস্থাপনা, ক্লাউড ইআরপি ও ফিন্যান্সিয়াল অটোমেশনের বাস্তব জ্ঞান ও স্ট্র্যাটেজি।">
+  <meta property="og:url" content="https://rifatuddin.ami.bd/blog/">
+  <meta property="og:image" content="https://rifatuddin.ami.bd/rifat-executive-dubai.jpg">
+
+  <!-- Favicon Suite -->
+  <link rel="icon" type="image/x-icon" href="../favicon.ico?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-deep: #060913;
+      --bg-card: rgba(13, 20, 36, 0.78);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-glow: rgba(56, 189, 248, 0.25);
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --cyan: #38bdf8;
+      --iris: #6366f1;
+      --gold: #facc15;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.7;
+      padding: 0 16px;
+    }
+    .header-nav {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 24px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.2rem;
+    }
+    .brand-logo span { color: var(--cyan); }
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      margin-left: 24px;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--cyan); }
+
+    .hub-hero {
+      max-width: 1100px;
+      margin: 48px auto 36px;
+      text-align: center;
+    }
+    .badge-pill {
+      display: inline-block;
+      padding: 6px 16px;
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      color: var(--cyan);
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .hub-hero h1 {
+      font-size: 2.8rem;
+      color: #fff;
+      font-family: 'Outfit', 'Hind Siliguri', sans-serif;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 16px;
+    }
+    .hub-hero p {
+      max-width: 680px;
+      margin: 0 auto;
+      color: var(--text-muted);
+      font-size: 1.15rem;
+    }
+
+    /* AdSense Responsive Slot */
+    .adsense-slot-container {
+      max-width: 1100px;
+      margin: 32px auto;
+      padding: 16px;
+      background: rgba(13, 20, 36, 0.4);
+      border: 1px dashed rgba(56, 189, 248, 0.25);
+      border-radius: 12px;
+      text-align: center;
+      min-height: 90px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .adsense-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #64748b;
+      margin-bottom: 6px;
+    }
+
+    /* Blog Grid */
+    .blog-grid {
+      max-width: 1100px;
+      margin: 40px auto 80px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 32px;
+    }
+    .blog-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glow);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+    .blog-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 45px rgba(56, 189, 248, 0.18);
+      border-color: rgba(56, 189, 248, 0.5);
+    }
+    .card-thumb-wrap {
+      width: 100%;
+      height: 220px;
+      overflow: hidden;
+      position: relative;
+    }
+    .card-thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    .blog-card:hover .card-thumb-wrap img {
+      transform: scale(1.05);
+    }
+    .card-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: rgba(6, 9, 19, 0.85);
+      backdrop-filter: blur(8px);
+      padding: 4px 12px;
+      border-radius: 9999px;
+      color: var(--cyan);
+      font-size: 0.8rem;
+      font-weight: 600;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+    .card-body {
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+    .card-meta {
+      font-size: 0.85rem;
+      color: #64748b;
+      margin-bottom: 10px;
+    }
+    .card-title {
+      font-size: 1.35rem;
+      color: #fff;
+      font-weight: 700;
+      line-height: 1.4;
+      margin-bottom: 12px;
+      transition: color 0.2s;
+    }
+    .blog-card:hover .card-title {
+      color: var(--cyan);
+    }
+    .card-excerpt {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+      flex-grow: 1;
+    }
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 16px;
+    }
+    .author-snippet {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.88rem;
+      color: #cbd5e1;
+    }
+    .author-snippet img {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid var(--cyan);
+      object-fit: cover;
+    }
+    .read-btn {
+      color: var(--cyan);
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.2s;
+    }
+    .read-btn:hover {
+      transform: translateX(4px);
+    }
+
+    footer {
+      max-width: 1100px;
+      margin: 0 auto 40px;
+      text-align: center;
+      color: #64748b;
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 24px;
+    }
+    footer a { color: var(--text-muted); text-decoration: none; margin: 0 10px; }
+    footer a:hover { color: var(--cyan); }
+  </style>
+</head>
+<body>
+
+  <header class="header-nav">
+    <a href="/" class="brand-logo">
+      <img src="../favicon-32x32.png" alt="Rifat Uddin" width="28" height="28" style="border-radius: 6px;">
+      Rifat Uddin <span>Official</span>
+    </a>
+    <nav class="nav-links">
+      <a href="/">Home</a>
+      <a href="/blog/" class="active">Blog</a>
+      <a href="/#erp">SohozKarbar ERP</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hub-hero">
+    <span class="badge-pill">Knowledge & Strategy Hub</span>
+    <h1>ব্যবসা, একাউন্টিং ও ক্লাউড অটোমেশন ইনসাইটস</h1>
+    <p>মাঠপর্যায়ের অভিজ্ঞতা, করপোরেট ফাইন্যান্স গভর্নেন্স এবং আধুনিক সফটওয়্যার টেকনোলজির বাস্তবমুখী গাইডলাইন।</p>
+  </section>
+
+  <!-- Top Hub AdSense Slot -->
+  <div class="adsense-slot-container">
+    <span class="adsense-label">Advertisement</span>
+    <div style="color: #475569; font-size: 0.9rem;">[Google AdSense Responsive Leaderboard Banner]</div>
+  </div>
+
+  <main class="blog-grid">
+
+    <!-- Card 1 -->
+    <article class="blog-card">
+      <div class="card-thumb-wrap">
+        <span class="card-badge">Finance & Accounting</span>
+        <img src="../demo-accounting-app.jpg" alt="SME Cash Flow and Ledger Management">
+      </div>
+      <div class="card-body">
+        <div class="card-meta">নভেম্বর ২০২৬ &bull; ৮ মিনিট পাঠ</div>
+        <h2 class="card-title">ক্ষুদ্র ও মাঝারি ব্যবসার (SME) বাকি খাতা ও ক্যাশ ফ্লো নিয়ন্ত্রণ: আধুনিক বাস্তবমুখী গাইড</h2>
+        <p class="card-excerpt">ব্যবসা বড় হচ্ছে অথচ ক্যাশ বক্সে টাকা থাকছে না? বাকির খাতার রক্তক্ষরণ রোধ এবং তারল্য (Liquidity) ধরে রাখার ৫টি প্রমাণিত সমাধান।</p>
+        <div class="card-footer">
+          <div class="author-snippet">
+            <img src="../rifat-executive-dubai.jpg" alt="Rifat Uddin">
+            <span>রিফাত উদ্দিন</span>
+          </div>
+          <a href="/blog/sme-cash-flow-and-credit-ledger-management.html" class="read-btn">সম্পূর্ণ পড়ুন &rarr;</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 2 -->
+    <article class="blog-card">
+      <div class="card-thumb-wrap">
+        <span class="card-badge">Cloud ERP & POS</span>
+        <img src="../demo-pos-app.jpg" alt="Cloud ERP and Smart POS Architecture">
+      </div>
+      <div class="card-body">
+        <div class="card-meta">নভেম্বর ২০২৬ &bull; ৭ মিনিট পাঠ</div>
+        <h2 class="card-title">ক্লাউড ইআরপি (Cloud ERP) ও স্মার্ট পিওএস: ২০২৬ সালে ব্যবসার হিসাব অটোমেশনের রূপরেখা</h2>
+        <p class="card-excerpt">ইন্টারনেট না থাকলেও সেলস বন্ধ হবে না! অফলাইন-ফার্স্ট ক্যাশিং, ইনস্ট্যান্ট থার্মাল প্রিন্টিং ও লাইভ স্টক অডিটের আধুনিক ফ্রেমওয়ার্ক।</p>
+        <div class="card-footer">
+          <div class="author-snippet">
+            <img src="../rifat-executive-dubai.jpg" alt="Rifat Uddin">
+            <span>রিফাত উদ্দিন</span>
+          </div>
+          <a href="/blog/cloud-erp-pos-retail-transformation-bangladesh.html" class="read-btn">সম্পূর্ণ পড়ুন &rarr;</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 3 -->
+    <article class="blog-card">
+      <div class="card-thumb-wrap">
+        <span class="card-badge">Tax & Compliance</span>
+        <img src="../rifat-executive-dubai.jpg" alt="Trade License, VAT and Bookkeeping">
+      </div>
+      <div class="card-body">
+        <div class="card-meta">নভেম্বর ২০২৬ &bull; ৮ মিনিট পাঠ</div>
+        <h2 class="card-title">নতুন ব্যবসা ও উদ্যোক্তাদের প্রাথমিক ভ্যাট, ট্যাক্স এবং বুককিপিং শৃঙ্খলা: প্র্যাকটিক্যাল গাইড</h2>
+        <p class="card-excerpt">ট্রেড লাইসেন্স, ই-টিন, ভ্যাট চালান (BIN) ও দৈনিক বুককিপিং শৃঙ্খলা কীভাবে রাখবেন? উদ্যোক্তাদের জন্য জরুরি আইনি ও আর্থিক পরামর্শ।</p>
+        <div class="card-footer">
+          <div class="author-snippet">
+            <img src="../rifat-executive-dubai.jpg" alt="Rifat Uddin">
+            <span>রিফাত উদ্দিন</span>
+          </div>
+          <a href="/blog/small-business-trade-license-vat-tax-bookkeeping.html" class="read-btn">সম্পূর্ণ পড়ুন &rarr;</a>
+        </div>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- Bottom AdSense Slot -->
+  <div class="adsense-slot-container">
+    <span class="adsense-label">Advertisement</span>
+    <div style="color: #475569; font-size: 0.9rem;">[Google AdSense Responsive Horizontal Banner]</div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Rifat Uddin. All rights reserved. | <a href="/privacy-policy.html">Privacy Policy</a> | <a href="/terms.html">Terms of Service</a> | <a href="/disclaimer.html">Disclaimer</a></p>
+  </footer>
+
+</body>
+</html>

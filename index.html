@@ -1407,6 +1407,7 @@
           <li><a href="#erp" class="island-nav-link" data-i18n="nav_erp">ERP</a></li>
           <li><a href="#projects" class="island-nav-link" data-i18n="nav_projects">প্রজেক্টস</a></li>
           <li><a href="#posts" class="island-nav-link" data-i18n="nav_posts">আর্টিকেল</a></li>
+          <li><a href="/blog/" class="island-nav-link" style="color: var(--cyan-bright); font-weight: 700;">ব্লগ হাব</a></li>
           <li><a href="#clients" class="island-nav-link" data-i18n="nav_clients">ক্লায়েন্টস</a></li>
           <li><a href="#career" class="island-nav-link" data-i18n="nav_career">অভিজ্ঞতা</a></li>
           <li><a href="#contact" class="island-nav-link" data-i18n="nav_contact">যোগাযোগ</a></li>
@@ -1747,6 +1748,13 @@
         <div class="cms-grid-layout" id="cmsPostsGrid">
           <!-- Populated dynamically via cms-store.js with featured photo covers -->
         </div>
+
+        <div style="text-align: center; margin-top: 40px;">
+          <a href="/blog/" class="btn-aurora-primary font-en" style="display: inline-flex; align-items: center; gap: 10px; padding: 14px 28px; text-decoration: none;">
+            <span>Explore All Blog Articles &amp; Guides</span>
+            <span>&rarr;</span>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -1932,6 +1940,10 @@
         </div>
 
         <div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap;">
+          <a href="/blog/" style="color: var(--cyan-bright); text-decoration: none; font-size: 0.85rem;">Blog</a>
+          <a href="/privacy-policy.html" style="color: var(--text-muted); text-decoration: none; font-size: 0.85rem;">Privacy Policy</a>
+          <a href="/terms.html" style="color: var(--text-muted); text-decoration: none; font-size: 0.85rem;">Terms</a>
+          <a href="/disclaimer.html" style="color: var(--text-muted); text-decoration: none; font-size: 0.85rem;">Disclaimer</a>
           <span class="font-bn" style="color: var(--text-muted); font-size: 0.82rem;">
             &copy; 2026 Rifat Uddin. All rights reserved &bull; Simple Technology, Smarter Business.
           </span>
@@ -2343,7 +2355,11 @@
       if (bodyEl) {
         const rawContent = isEn ? (post.content_en || post.content_bn) : (post.content_bn || post.content_en);
         bodyEl.className = (isEn ? 'font-en' : 'font-bn');
-        bodyEl.innerHTML = (rawContent || '').split('\n\n').map(p => `<p style="margin-bottom: 18px;">${escapeHtml(p)}</p>`).join('');
+        let bodyHtml = (rawContent || '').split('\n\n').map(p => `<p style="margin-bottom: 18px;">${escapeHtml(p)}</p>`).join('');
+        if (post.link && post.link !== '#') {
+          bodyHtml += `<div style="margin-top: 28px; padding-top: 20px; border-top: 1px dashed rgba(56,189,248,0.3);"><a href="${escapeHtml(post.link)}" class="btn-aurora-primary font-en" style="display: inline-block; padding: 10px 22px; text-decoration: none; font-size: 0.92rem;"><span>Open Dedicated Article Page &rarr;</span></a></div>`;
+        }
+        bodyEl.innerHTML = bodyHtml;
       }
 
       if (modal) {
