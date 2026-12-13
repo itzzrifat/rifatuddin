@@ -1,0 +1,176 @@
+/* ==============================================================
+   NEW LOOK 2026 — Light Professional Theme (Override Layer)
+   Content & structure unchanged; design only. Loaded after the
+   original theme so these rules win the cascade.
+   ============================================================== */
+:root {
+  --bg-dark: #f4f6fb;
+  --bg-surface: #ffffff;
+  --bg-card: #ffffff;
+  --bg-card-hover: #ffffff;
+
+  --cyan-bright: #2563eb;
+  --cyan-glow: rgba(37, 99, 235, 0.12);
+  --iris-royal: #4f46e5;
+  --iris-glow: rgba(79, 70, 229, 0.12);
+  --violet-luminous: #7c3aed;
+
+  --gold-champagne: #b45309;
+  --gold-light: #92400e;
+  --gold-glow: rgba(245, 158, 11, 0.12);
+
+  --text-white: #0f172a;
+  --text-subtle: #334155;
+  --text-muted: #64748b;
+
+  --border-subtle: #e2e8f0;
+  --border-glow: #bfdbfe;
+  --border-gold: #fde68a;
+}
+
+html { background: #f4f6fb; color: #0f172a; }
+body {
+  background:
+    radial-gradient(1100px 480px at 85% -5%, rgba(37, 99, 235, 0.07), transparent 60%),
+    radial-gradient(900px 420px at -10% 22%, rgba(245, 158, 11, 0.05), transparent 60%),
+    #f4f6fb;
+  color: #0f172a;
+}
+
+/* Calm background: hide the aurora orbs & cyber grid */
+.aurora-bg-container { display: none !important; }
+.cyber-grid-overlay { display: none !important; }
+
+/* ---------- Gradient headline text -> solid professional ---------- */
+.aurora-gradient {
+  background: none;
+  -webkit-background-clip: initial;
+  -webkit-text-fill-color: #1d4ed8;
+  color: #1d4ed8;
+}
+.titanium-gradient {
+  background: none;
+  -webkit-background-clip: initial;
+  -webkit-text-fill-color: #0f172a;
+  color: #0f172a;
+}
+.cyan-bright { color: #2563eb !important; }
+
+/* ---------- Floating nav island -> clean white bar ---------- */
+.header-island {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+.header-island:hover {
+  border-color: #bfdbfe;
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.12);
+}
+.island-brand-name { color: #0f172a; }
+.island-brand-sub { color: #2563eb; }
+.island-nav-link { color: #334155; }
+.island-nav-link:hover { color: #1d4ed8; }
+.brand-avatar-mini { border-color: #2563eb; }
+
+/* ---------- Pills, tags, buttons ---------- */
+.section-pill-tag {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1d4ed8;
+}
+.bento-tag-pill {
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  color: #334155;
+}
+.btn-aurora-primary {
+  background: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+}
+.btn-aurora-primary:hover { background: #1d4ed8; }
+.card-action-btn {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1d4ed8;
+}
+.card-action-btn:hover { background: #dbeafe; }
+
+/* ---------- Cards: white, bordered, soft shadow ---------- */
+.metric-mesh-card,
+.timeline-card,
+.gallery-photo-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.metric-mesh-card:hover,
+.timeline-card:hover {
+  background: #ffffff;
+  border-color: #bfdbfe;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.09);
+}
+.bento-icon-emblem {
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+}
+.timeline-date-chip {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1d4ed8;
+}
+.gallery-photo-card { background: #e2e8f0; }
+
+/* ERP feature bullets */
+.erp-feature-item { color: #334155; }
+
+/* ---------- Section headings ---------- */
+.section-heading-h2 { color: #0f172a; }
+.section-subtitle-lead { color: #475569; }
+
+/* ---------- Footer: light slate ---------- */
+footer {
+  background: #0f172a;
+  border-top: 1px solid #0f172a;
+  color: #e2e8f0;
+}
+footer a { color: #93c5fd; }
+footer .font-en, footer .font-bn { color: #cbd5e1; }
+.client-footer-box { border-top-color: rgba(255, 255, 255, 0.14); }
+
+/* ---------- Generic surfaces that used white-alpha ---------- */
+[class*="card"], [class*="panel"], [class*="box"] {
+  border-color: #e2e8f0;
+}
+input, textarea, select {
+  background: #ffffff;
+  color: #0f172a;
+  border-color: #cbd5e1;
+}
+::selection { background: #bfdbfe; color: #0f172a; }
+
+/* ---------- Fix explicit white texts for the light theme ---------- */
+main h1, main h2, main h3, main h4 { color: #0f172a; }
+main strong { color: #0f172a; }
+.hero-bio-lead strong { color: #1d4ed8 !important; }
+.metric-title, .bento-entity-title, .project-card-title,
+.post-card-title, .timeline-role-title, .client-info-col h4 { color: #0f172a !important; }
+.btn-glass-secondary {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #1e293b;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+.btn-glass-secondary:hover { border-color: #2563eb; color: #1d4ed8; }
+.island-nav-link { font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif; }
+.island-nav-link:hover { color: #1d4ed8 !important; background: #eff6ff; }
+.island-brand-name { font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif; }
+/* Particle canvas belongs to the dark theme — fade it out */
+canvas { opacity: 0 !important; }
+/* Portrait overlay badges sit on the photo — keep them readable */
+.hero-visual-card .badge-value, .hero-visual-card [class*="badge"] { color: #ffffff !important; }
+.btn-glass-secondary, .btn-aurora-primary, .hero-cta-group a {
+  font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+}
