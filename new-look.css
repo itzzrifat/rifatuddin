@@ -208,3 +208,33 @@ main [class*="glass"], main [class*="panel"], main [class*="card"] {
 footer span[style*="color: #fff"], footer [style*="color: #fff"] {
   color: #ffffff !important;
 }
+
+/* ERP showcase panel: dark panel -> light */
+.erp-stage-container {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08) !important;
+}
+.erp-tab-nav {
+  background: #f8fafc !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+.erp-tab-btn {
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 2px solid transparent !important;
+  color: #475569 !important;
+}
+.erp-tab-btn:hover { color: #1d4ed8 !important; background: #eff6ff !important; }
+.erp-tab-btn.active {
+  color: #1d4ed8 !important;
+  background: #eff6ff !important;
+  border-bottom-color: #2563eb !important;
+}
+#tabTitle { color: #0f172a !important; }
+#tabDesc { color: #475569 !important; }
+.erp-feature-item { color: #334155 !important; }
+.erp-screenshot-box {
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.12) !important;
+}
