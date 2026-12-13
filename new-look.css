@@ -174,3 +174,37 @@ canvas { opacity: 0 !important; }
 .btn-glass-secondary, .btn-aurora-primary, .hero-cta-group a {
   font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
 }
+
+/* ---------- Readability fix 2026-12-13: leftover white text ---------- */
+#tabTitle,
+[data-i18n="research_heading"],
+[data-i18n="contact_heading"],
+#cmsModalTitle,
+main h2[style*="color: #fff"],
+main h3[style*="color: #fff"],
+main div[style*="color: #fff"] {
+  color: #0f172a !important;
+}
+.mobile-menu-btn,
+.erp-tab-btn,
+.cms-modal-close-btn {
+  color: #1e293b !important;
+  background: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+}
+.erp-tab-btn:hover, .erp-tab-btn.active {
+  color: #1d4ed8 !important;
+  background: #eff6ff !important;
+  border-color: #bfdbfe !important;
+}
+main p, main li, main span, main td, main th, main label {
+  color: inherit;
+}
+main [class*="glass"], main [class*="panel"], main [class*="card"] {
+  background-color: #ffffff;
+  border-color: #e2e8f0;
+}
+.cta-wa-btn, .btn-aurora-primary { color: #ffffff !important; }
+footer span[style*="color: #fff"], footer [style*="color: #fff"] {
+  color: #ffffff !important;
+}
